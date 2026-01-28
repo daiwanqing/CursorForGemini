@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DNF 风格背包 UI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="inventory-window">
+            <div class="window-header">
+                <span class="window-title">物品栏</span>
+                <button class="close-btn">X</button>
+            </div>
+            
+            <div class="tabs">
+                <div class="tab active" data-tab="equipment">装备</div>
+                <div class="tab" data-tab="consumable">消耗品</div>
+                <div class="tab" data-tab="material">材料</div>
+                <div class="tab" data-tab="profession">副职业</div>
+                <div class="tab" data-tab="quest">任务</div>
+            </div>
+
+            <div class="inventory-content">
+                <div class="grid-container" id="inventory-grid">
+                    <!-- JavaScript will populate grid items here -->
+                </div>
+            </div>
+
+            <div class="window-footer">
+                <div class="weight-bar">
+                    <span>重量: </span>
+                    <div class="progress-bg">
+                        <div class="progress-fill" style="width: 45%;"></div>
+                    </div>
+                    <span class="weight-text">45%</span>
+                </div>
+                <div class="money-display">
+                    <span class="gold-icon">G</span>
+                    <span class="gold-amount">12,345,678</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
